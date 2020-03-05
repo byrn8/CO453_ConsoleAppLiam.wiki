@@ -7,8 +7,11 @@ This program will ask the user to input an amount of cars that were seen for eve
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Hour 1 | 452 | Hour 1 Car Count 452 | Hour 1 Car Count 452 | Works fine |
+| Hour 2 | 21 | Hour 2 Car Count 21 | Hour 2 Car Count 21 | Works fine |
+| Hour 3 | 47 | Hour 3 Car Count 47 | Hour 3 Car Count 47 | Works fine |
+| Hour 4 | 777 | Hour 4 Car Count 777 | Hour 4 Car Count 777 | Works fine |
+| Hour 5 | 6 | Hour 5 Car Count 6 | Hour 5 Car Count 6 | Works fine |
+| Total | n/a | 1303 | 1303 | Works fine |
+
+During my test that I did I couldn't find any errors at all. Everything worked completely fine.
