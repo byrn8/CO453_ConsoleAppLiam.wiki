@@ -13,8 +13,9 @@ This program gives the user the choice between 4 different options. The first ch
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Book room 5 | 2 Guests | Room 5 booked for 2 people | Room 5 booked for 2 people | Works fine |
+| Vacate room 5 | Room 5 | Room 5 has been vacated | Room 5 has been vacated | Works fine |
+| Display all room details | Option 3 | Shows data for all rooms | Shows data for all rooms | Works fine |
+| Vacate all rooms | Option 4 | Vacate all rooms | Vacate all rooms | Works fine |
+
+During the test no errors occurred so I assume that the program will work with every single room that the user inputs into it.
