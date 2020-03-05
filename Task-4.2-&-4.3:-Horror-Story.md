@@ -8,7 +8,7 @@ This program will write out a story for the user based on if they choose 'defaul
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Town | Cork | Add to story | as expected | works fine |
+| Town | Limerick | Add to story | as expected | works fine |
 | Gender | Male | Male pronouns | as expected | works fine |
 | Weapon | Bat | Add to story | as expected | works fine |
 | Bus Number | 121 | Add to story | as expected | works fine |
