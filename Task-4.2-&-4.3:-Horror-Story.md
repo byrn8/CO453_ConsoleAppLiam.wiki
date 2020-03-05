@@ -12,4 +12,5 @@ This program will write out a story for the user based on if they choose 'defaul
 | Gender | Male | Male pronouns | as expected | works fine |
 | Weapon | Golf Club | Add to story | as expected | works fine |
 | Bus Number | 7878 | Add to story | as expected | works fine |
+
 Every string that i input into the program was successfully displayed in both of the chapters. Everything worked as expected so there were no errors.
