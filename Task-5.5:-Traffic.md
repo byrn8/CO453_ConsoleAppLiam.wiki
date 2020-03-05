@@ -14,4 +14,4 @@ This program will ask the user to input an amount of cars that were seen for eve
 | Hour 5 | 6 | Hour 5 Car Count 6 | Hour 5 Car Count 6 | Works fine |
 | Total | n/a | 1303 | 1303 | Works fine |
 
-During my test that I did I couldn't find any errors at all. Everything worked completely fine.
+During the test that I did I couldn't find any errors at all. Everything worked completely fine.
