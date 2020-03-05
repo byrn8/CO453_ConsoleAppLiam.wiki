@@ -1,1 +1,14 @@
-# Task 5.6: Motel
+# Description
+
+# Screenshots
+
+# Class Diagrams
+
+# Testing & Success Evaluation
+| Test  | Data | Expected | Actual | Comment |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
