@@ -11,8 +11,8 @@ This program is a simple rock, paper, scissors game that will ask the user to in
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Win | STONE VS SCISSORS | Win | Win | Works fine |
+| Lose | SCISSORS VS STONE | Lose | Lose | Works fine |
+| Draw | PAPER VS PAPER | Draw | Draw | Works fine |
+
+In terms of the results I got, the program works completely fine but there was one problem I had where the choice picture would block out some of the text and I wasn't able to find a solution unfortunately. Other than that i came across no problems at all.
