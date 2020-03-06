@@ -7,7 +7,7 @@ This program is a simple rock, paper, scissors game that will ask the user to in
 
 ![PROJECT DRAW](https://user-images.githubusercontent.com/60743169/76037145-0a154a80-5f3e-11ea-9c16-3ee1e5609773.PNG)
 # Class Diagrams
-
+![cdproject](https://user-images.githubusercontent.com/60743169/76042205-fd97ee80-5f4b-11ea-8399-5dbc7152cf05.PNG)
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
