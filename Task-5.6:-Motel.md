@@ -9,7 +9,7 @@ This program gives the user the choice between 4 different options. The first ch
 
 ![task 5 6 four](https://user-images.githubusercontent.com/60743169/76034833-ec44e700-5f37-11ea-8af6-091975056fea.PNG)
 # Class Diagrams
-
+![cdmotel](https://user-images.githubusercontent.com/60743169/76042187-ef49d280-5f4b-11ea-84e1-48f6bd25caee.PNG)
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
