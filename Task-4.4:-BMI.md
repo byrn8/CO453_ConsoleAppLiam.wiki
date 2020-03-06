@@ -3,7 +3,7 @@ This program will ask the user to input their height and weight and will calcula
 # Screenshots
 ![Task 4 4](https://user-images.githubusercontent.com/60743169/75985774-cc380800-5ee4-11ea-9713-0efc70b94b26.PNG)
 # Class Diagrams
-
+![cdbmi](https://user-images.githubusercontent.com/60743169/76042056-a3972900-5f4b-11ea-8fe6-413bd6cbecc3.PNG)
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
