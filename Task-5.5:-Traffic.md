@@ -3,7 +3,7 @@ This program will ask the user to input an amount of cars that were seen for eve
 # Screenshots
 ![Task 5 5](https://user-images.githubusercontent.com/60743169/76033216-9ec67b00-5f33-11ea-89b4-b806480ce286.PNG)
 # Class Diagrams
-
+![cdtraffic](https://user-images.githubusercontent.com/60743169/76042168-e22ce380-5f4b-11ea-9442-3fc2dd928fc2.PNG)
 # Testing & Success Evaluation
 | Test  | Data | Expected | Actual | Comment |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
