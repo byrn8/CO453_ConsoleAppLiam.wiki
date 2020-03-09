@@ -19,3 +19,4 @@ MAX is too generic, it could mean maximum no of players or maximum score
 | Poor Structure  | 0  | Good  |
 | Code Not Working  | 0  | Code works fully  |
 ## Comments
+MAX is too generic, it could mean maximum no of players or maximum score
