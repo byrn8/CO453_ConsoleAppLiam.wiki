@@ -32,4 +32,14 @@ Could have made use of the SimpleIO class to reduce code duplication
 | Code Not Working  | 0  | Code works fully  |
 ## Comments
 You needed full documentation for this IS program
-
+# Task 4.4 BMI (4.0/5)
+| Reason| Deductions| Comment |
+|---|:-:|:-:
+| Documentation  |  1.0 |  missing use case diagram, not enough testing |
+| Block Comments  |  0 |  Good |
+| Poor Names  | 0  |  Good Naming |
+| Poor Layout  | 0  | Excellent Layout  |
+| Poor Structure  | 0  | Good  |
+| Code Not Working  | 0  | Code works fully  |
+## Comments
+You should have tested all possible outcomes in your test plan, and maybe an invalid input
